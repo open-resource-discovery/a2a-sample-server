@@ -32,7 +32,7 @@
     "@sap/eslint-config": "0.5.2",
     "@types/express": "5.0.6",
     "@types/jest": "30.0.0",
-    "@types/node": "25.9.13",
+    "@types/node": "26.6.12",
     "@types/supertest": "7.2.1",
     "eslint": "10.17.0",
     "jest": "30.5.2",
@@ -43,7 +43,8 @@
     "typescript": "5.9.3"
   },
   "overrides": {
-    "minimatch": "^11.0.4"
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
   },
   "packageManager": "npm@11.20.0",
   "devEngines": {
