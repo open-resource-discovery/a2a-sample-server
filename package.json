@@ -43,7 +43,7 @@
     "typescript": "5.9.3"
   },
   "overrides": {
-    "glob": "15.0.5",
+    "glob": "15.0.14",
     "minimatch": "11.0.13"
   },
   "packageManager": "npm@12.2.3",
